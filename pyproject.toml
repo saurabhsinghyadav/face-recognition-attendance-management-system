@@ -1,0 +1,20 @@
+[project]
+name = "face-recognition-attendance-management-system"
+version = "1.0.0"
+description = "Face Recognition Attendance Management System using Python, Tkinter, OpenCV, and MySQL"
+authors = [{ name = "Saurabh Singh Yadav" }]
+readme = "README.md"
+
+requires-python = ">=3.12"
+
+dependencies = [
+"opencv-contrib-python",
+"numpy",
+"Pillow",
+"mysql-connector-python",
+"customtkinter"
+]
+
+# ✅ Important for your local/project-only setup
+[tool.uv]
+link-mode = "copy"

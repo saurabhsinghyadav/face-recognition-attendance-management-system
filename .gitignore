@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+
+# UV
+uv.exe
+
+# Environments
+.venv
+
+# Visual Studio Code
+.vscode/
+
+# Ruff stuff:
+.ruff_cache/
